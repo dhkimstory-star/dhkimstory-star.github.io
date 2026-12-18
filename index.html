@@ -40,6 +40,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
       <a href="#book">작품</a>
       <a href="#talks">강연</a>
       <a href="#video">영상 강의</a>
+      <a href="#writing">글</a>
       <a href="#criticism">비평과 연구</a>
       <a href="#about">소개</a>
       <a href="#japanese" lang="ja">日本語</a>
@@ -216,6 +217,36 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
       <a class="card vid" href="https://www.youtube.com/watch?v=A2ZjSyRWICs"><img src="img/yt/A2ZjSyRWICs.jpg" alt="인간의 윤리는 무엇인가 영상 썸네일" width="800" height="450" loading="lazy"><div class="t"><p class="k">화산도로 읽는 제주4·3항쟁 · EP.18</p><h3>인간의 윤리는 무엇인가</h3><p>김석범 『화산도』</p></div></a>
     </div>
     <div class="arrows"><button data-s="s3" data-d="-1" aria-label="이전">‹</button><button data-s="s3" data-d="1" aria-label="다음">›</button></div>
+  </div>
+</section>
+
+<style>
+.writing{padding:28px 0 40px}
+.posts{background:var(--card);border-radius:18px;box-shadow:0 4px 12px rgba(0,0,0,.06);padding:8px clamp(22px,3vw,34px)}
+.post{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+.post:last-child{border-bottom:0}
+.post time{font-size:14px;color:var(--gray);font-weight:600}
+.post .src{display:block;font-size:13px;color:var(--gray);margin-top:4px;font-weight:400}
+.post h3{font-size:22px;line-height:1.35}
+.post p{margin:10px 0 0;font-size:16px;line-height:1.7;color:var(--gray)}
+.post .links{margin-top:14px;display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--teal);margin-bottom:6px}
+@media(max-width:640px){.post{grid-template-columns:1fr;gap:8px}}
+</style>
+<section class="writing" id="writing">
+  <h2 class="wrap" style="font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin-bottom:20px">글. <span style="color:var(--gray)">칼럼과 기고.</span></h2>
+  <div class="wrap">
+    <div class="posts">
+      <article class="post">
+        <div><time datetime="2022-09-20">2022. 9. 20.</time><span class="src">제주의소리<br>평화예술칼럼 97</span></div>
+        <div>
+          <span class="tag">오키나와 · 동아시아</span>
+          <h3>동아시아를 다시 생각한다 ― 오키나와 작가 아라카와 아키라</h3>
+          <p>냉전기 오키나와와 제주가 함께 겪은 국가폭력과 식민적 억압을 되짚고, 오키나와의 작가이자 사상가 아라카와 아키라의 '반국가'의 사상과 지역 자기결정의 물음을 프란츠 파농의 폭력론과 겹쳐 읽는다. 그 사유를 다시 읽는 일이 동아시아의 새로운 평화 연대를 여는 출발점이 될 수 있다고 말하는 글.</p>
+          <div class="links"><a href="https://www.jejusori.net/news/articleView.html?idxno=407831">제주의소리에서 전문 읽기 ›</a><span style="color:var(--gray);font-size:14px">영어·일본어 번역 함께 실림</span></div>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
