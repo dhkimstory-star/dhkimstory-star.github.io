@@ -40,7 +40,7 @@ main.list{max-width:1180px}
 .post{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
 .post:last-child{border-bottom:0}
 .post time{font-size:14px;color:var(--gray);font-weight:600}
-.post .src{display:block;font-size:13px;color:var(--gray);margin-top:4px}
+.post .src{display:block;font-size:13px;color:var(--gray);margin-top:4px;background:none;padding:0;border-radius:0;box-shadow:none;line-height:1.5}
 .tag{display:inline-block;font-size:12px;font-weight:600;color:var(--teal);margin-bottom:6px}
 .post h3{font-size:21px;line-height:1.4;margin:0}
 .post p{margin:10px 0 0;font-size:16px;line-height:1.7;color:var(--gray)}
@@ -52,8 +52,22 @@ main.list{max-width:1180px}
 <header class="bar"><div><a class="me" href="../index.html">김동현</a><a href="../index.html">홈으로 ›</a></div></header>
 <main class="list">
   <div class="top"><h1>글. <span>칼럼과 기고.</span></h1>
-  <div class="jump"><a href="#g0">하루를 시작하며</a><a href="#g1">평화예술칼럼</a><a href="#g2">내 인생의 책</a></div></div>
-  <section class="grp" id="g0">
+  <div class="jump"><a href="#g3">강의 노트</a><a href="#g0">하루를 시작하며</a><a href="#g1">평화예술칼럼</a><a href="#g2">내 인생의 책</a></div></div>
+  <section class="grp" id="g3">
+    <h2>강의 노트. <span>유튜브 오늘의 문장</span></h2>
+    <p class="intro">유튜브 강의를 글로 옮겨 다시 읽는 자리. 영상과 함께, 또는 영상 없이 읽을 수 있습니다.</p>
+    <div class="posts">
+      <article class="post">
+        <div><time datetime="2026-12-17">2026. 12. 17.</time><span class="src">소설로 읽는 제주4·3항쟁 S2</span></div>
+        <div>
+          <span class="tag">세계문학 · 제주4·3 · 유령</span>
+          <h3><a href="lecture-beloved.html" style="color:inherit">죽은 자는 왜 돌아오는가 — 『빌러비드』와 「만덕유령기담」</a></h3>
+          <p>토니 모리슨 『빌러비드』와 김석범 「만덕유령기담」, 현기영 「순이삼촌」을 겹쳐 읽으며, 국가가 사람으로 세지 않은 몸들이 왜 유령이 되어 돌아오는지를 묻는다.</p>
+          <div class="links"><a href="lecture-beloved.html">전문 읽기 ›</a><a href="https://www.youtube.com/watch?v=qLZqDUY8Ve4">강의 영상 ›</a></div>
+        </div>
+      </article>
+    </div>
+  </section>  <section class="grp" id="g0">
     <h2>하루를 시작하며. <span>한라일보</span></h2>
     <p class="intro">제주의 오늘에서 4·3과 기억, 문화의 자리를 묻는 한라일보 칼럼.</p>
     <div class="posts">
