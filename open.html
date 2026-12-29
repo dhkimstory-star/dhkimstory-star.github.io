@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>옵시디언 열기</title>
+<style>
+  body{font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;display:grid;place-items:center;min-height:90vh;margin:0;padding:0 20px;text-align:center;color:#1d1d1f;background:#fff}
+  a{display:inline-block;padding:14px 26px;border-radius:999px;background:#1d1d1f;color:#fff;text-decoration:none}
+  p{line-height:1.6;word-break:keep-all}
+</style>
+</head>
+<body>
+<main>
+  <p id="msg">열 원고의 주소가 없습니다.</p>
+  <a id="go" hidden>옵시디언에서 열기</a>
+</main>
+<script>
+  function run() {
+    var url = location.hash.slice(1);
+    // 옵시디언의 '열기' 주소만 허용한다
+    if (url.indexOf("obsidian://open?") !== 0) return;
+    var name = "";
+    try { name = (new URLSearchParams(url.split("?")[1]).get("file") || "").split("/").pop(); } catch (e) {}
+    document.getElementById("msg").textContent = (name ? "「" + name + "」 " : "") + "원고를 여는 중입니다. 열리지 않으면 아래 버튼을 누르세요.";
+    var a = document.getElementById("go");
+    a.href = url; a.hidden = false;
+    location.href = url;
+  }
+  addEventListener("hashchange", run);
+  run();
+</script>
+</body>
+</html>
